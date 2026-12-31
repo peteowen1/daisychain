@@ -1,4 +1,4 @@
-# daisychain: AFLW Data Analysis and Predictive Modeling
+# daisychain: AFLW Data Analysis and Predictive Modeling <img src="man/figures/logo.png" align="right" height="139" alt="daisychain hex logo" />
 
 ## Overview
 
